@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976894496273",
+    "project_id": "duanvitrixe",
+    "storage_bucket": "duanvitrixe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976894496273:android:68b921283d2f84d90eebb0",
+        "android_client_info": {
+          "package_name": "com.example.code_vitri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzCdjvLuzhj5XUXtLhLzwH6DVZfV4zwsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
